@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">GeeksforGeeks</h1>
+            <h3 class="subtitle">Expense Tracker Using JavaScript</h3>
+        </header>
+
+        <section class="balance-card">
+            <h2>✔ Balance: <span id="balance-amount">0</span></h2>
+            <div class="totals-container">
+                <div class="total-box">
+                    <p>Total Income:</p>
+                    <p class="income-text" id="income-amount">0</p>
+                </div>
+                <div class="vertical-divider"></div>
+                <div class="total-box">
+                    <p>Total Expenses:</p>
+                    <p class="expense-text" id="expense-amount">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="main-content">
+            
+            <div class="left-col">
+                <h2 class="section-title">Expenses</h2>
+                <table class="expense-table">
+                    <thead>
+                        <tr>
+                            <th>S.no.</th>
+                            <th>Name</th>
+                            <th>Amount</th>
+                            <th>Type</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        </tbody>
+                </table>
+            </div>
+
+            <div class="center-divider"></div>
+
+            <div class="right-col">
+                <h2 class="section-title">Add new</h2>
+                <form id="expense-form">
+                    <div class="form-group">
+                        <label for="entry-type">Entry type:</label>
+                        <select id="entry-type">
+                            <option value="expense">Expense</option>
+                            <option value="income">Income</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="entry-name">Name:</label>
+                        <input type="text" id="entry-name" placeholder="name" autocomplete="off">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="entry-amount">Amount:</label>
+                        <input type="number" id="entry-amount" placeholder="0" min="1">
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Add Expense</button>
+                </form>
+            </div>
+
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

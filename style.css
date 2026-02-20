@@ -1,0 +1,211 @@
+/* Global Styles & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fafafa;
+    font-family: 'Times New Roman', Times, serif;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Header Section */
+header {
+    text-align: center;
+}
+
+.title {
+    color: #0f9d58; /* GeeksforGeeks Green */
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #000;
+}
+
+/* Balance Card Section */
+.balance-card {
+    background-color: #fff;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.balance-card h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.totals-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.total-box p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.income-text {
+    color: #0f9d58;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.expense-text {
+    color: #e53935;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.vertical-divider {
+    width: 2px;
+    height: 50px;
+    background-color: #ddd;
+}
+
+/* Bottom Section */
+.main-content {
+    background-color: #fff;
+    width: 100%;
+    display: flex;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.left-col, .right-col {
+    flex: 1;
+    padding: 30px;
+}
+
+.center-divider {
+    width: 2px;
+    background-color: #ddd;
+    margin: 20px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* Table Styles */
+.expense-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.expense-table th {
+    background-color: #58ff9c;
+    padding: 12px 10px;
+    font-weight: bold;
+}
+
+.expense-table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.expense-table tr:hover {
+    background-color: #f9f9f9;
+}
+
+.icon-income {
+    color: #0f9d58;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.icon-expense {
+    color: #e53935;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #555;
+}
+
+.delete-btn:hover {
+    color: #e53935;
+}
+
+/* Form Styles */
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    width: 100px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.form-group input, 
+.form-group select {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.submit-btn {
+    display: block;
+    margin: 20px auto 0;
+    padding: 6px 15px;
+    background-color: #efefef;
+    border: 1px solid #555;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: inherit;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+.submit-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .main-content {
+        flex-direction: column;
+    }
+    .center-divider {
+        width: 100%;
+        height: 2px;
+        margin: 0;
+    }
+}
