@@ -1,4 +1,3 @@
-/* Global Styles & Reset */
 * {
     margin: 0;
     padding: 0;
@@ -23,13 +22,12 @@ body {
     gap: 30px;
 }
 
-/* Header Section */
 header {
     text-align: center;
 }
 
 .title {
-    color: #0f9d58; /* GeeksforGeeks Green */
+    color: #0f9d58;
     font-size: 28px;
     margin-bottom: 10px;
 }
@@ -39,7 +37,6 @@ header {
     color: #000;
 }
 
-/* Balance Card Section */
 .balance-card {
     background-color: #fff;
     width: 100%;
@@ -85,7 +82,6 @@ header {
     background-color: #ddd;
 }
 
-/* Bottom Section */
 .main-content {
     background-color: #fff;
     width: 100%;
@@ -112,7 +108,6 @@ header {
     font-size: 22px;
 }
 
-/* Table Styles */
 .expense-table {
     width: 100%;
     border-collapse: collapse;
@@ -158,7 +153,6 @@ header {
     color: #e53935;
 }
 
-/* Form Styles */
 .form-group {
     display: flex;
     align-items: center;
@@ -198,7 +192,6 @@ header {
     background-color: #e0e0e0;
 }
 
-/* Responsive adjustments */
 @media (max-width: 768px) {
     .main-content {
         flex-direction: column;
